@@ -18,3 +18,5 @@ jobs:
           python-version: ${{ matrix.python }}
       - name: Run lite demo
         run: python fixtures/check_claim.py
+      - name: Run lite checker on this repo
+        run: python lite_check.py -- python fixtures/check_claim.py
